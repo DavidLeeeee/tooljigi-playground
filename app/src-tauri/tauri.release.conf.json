@@ -1,0 +1,7 @@
+{
+  "bundle": {
+    "resources": {
+      "../../server/dist/playground-server/": "server/"
+    }
+  }
+}

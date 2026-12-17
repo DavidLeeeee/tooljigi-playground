@@ -1,0 +1,30 @@
+[package]
+name = "tooljigi-playground"
+version = "0.1.0"
+description = "tooljigi-playground: see tooljigi decide every AI tool call"
+edition = "2021"
+rust-version = "1.80"
+license = "Apache-2.0"
+
+[lib]
+name = "tooljigi_playground_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon"] }
+tauri-plugin-notification = "2"
+tauri-plugin-global-shortcut = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+dirs = "6"
+rand = "0.9"
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = "s"
+panic = "abort"
+strip = true

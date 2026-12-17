@@ -1,0 +1,14 @@
+[[permission]]
+identifier = "allow-server-info"
+description = "Read the sidecar's port and start token."
+commands.allow = ["server_info"]
+
+[[permission]]
+identifier = "allow-force-stop"
+description = "Write the STOP file (kill switch) directly."
+commands.allow = ["force_stop"]
+
+[[permission]]
+identifier = "allow-sidecar-log"
+description = "Read the sidecar's recent output when it fails to start."
+commands.allow = ["sidecar_log"]

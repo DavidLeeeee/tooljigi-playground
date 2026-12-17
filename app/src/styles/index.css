@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #ffffff;
+  --color-bg2: #f7f8fa;
+  --color-line: #e5e7eb;
+  --color-ink: #111827;
+  --color-sub: #6b7280;
+  --color-brand: #1e3a8a;
+  --color-danger: #dc2626;
+  --color-term: #0b0f14;
+  --color-term-ink: #d1d5db;
+  --color-term-dim: #6b7280;
+  --color-term-sel: #1f2937;
+  --color-v-allow: #22c55e;
+  --color-v-deny: #ef4444;
+  --color-v-ask: #eab308;
+  --color-v-modify: #3b82f6;
+  --color-v-model: #a78bfa;
+  --color-v-sys: #9ca3af;
+  --font-sans: "Pretendard", "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  --font-mono: "Cascadia Mono", "Consolas", "D2Coding", ui-monospace, monospace;
+  --radius-md: 6px;
+}
+
+html, body, #root { height: 100%; }
+body { margin: 0; background: var(--color-bg); color: var(--color-ink); font-family: var(--font-sans); font-size: 14px; }
+.term { background: var(--color-term); color: var(--color-term-ink); font-family: var(--font-mono); font-size: 12.5px; line-height: 1.5; }
+.term ::selection { background: #374151; }
+.btn { white-space: nowrap; display: inline-flex; align-items: center; gap: .375rem; border: 1px solid var(--color-line); background: #fff; border-radius: 6px; padding: .3rem .7rem; font-size: 13px; cursor: pointer; }
+.btn:hover { background: var(--color-bg2); }
+.btn:disabled { opacity: .5; cursor: not-allowed; }
+.btn-primary { background: var(--color-brand); border-color: var(--color-brand); color: #fff; }
+.btn-primary:hover { background: #1e40af; }
+.btn-danger { background: var(--color-danger); border-color: var(--color-danger); color: #fff; }
+.btn-danger:hover { background: #b91c1c; }
+.input { border: 1px solid var(--color-line); border-radius: 6px; padding: .35rem .6rem; font-size: 13px; background: #fff; }
+.input:focus, .btn:focus-visible { outline: 2px solid #93c5fd; outline-offset: 1px; }
+.card { border: 1px solid var(--color-line); border-radius: 6px; background: #fff; }
+.badge { display: inline-flex; align-items: center; gap: .25rem; border-radius: 999px; padding: 0 .5rem; font-size: 11.5px; line-height: 1.6; border: 1px solid var(--color-line); background: var(--color-bg2); color: var(--color-sub); white-space: nowrap; }
+.code { font-family: var(--font-mono); font-size: 12.5px; }
+table.tbl { border-collapse: collapse; width: 100%; }
+table.tbl th, table.tbl td { border-bottom: 1px solid var(--color-line); padding: .4rem .5rem; text-align: left; font-size: 13px; }
+table.tbl th { color: var(--color-sub); font-weight: 500; background: var(--color-bg2); position: sticky; top: 0; z-index: 1; }

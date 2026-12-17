@@ -1,0 +1,13 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "The main window: app commands, notifications, events.",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "notification:default",
+    "allow-server-info",
+    "allow-force-stop",
+    "allow-sidecar-log"
+  ]
+}
